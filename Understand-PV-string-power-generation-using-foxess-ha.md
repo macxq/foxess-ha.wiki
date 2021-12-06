@@ -24,14 +24,14 @@ Solar Generation = battery charge - battery discharge - Grid consumption + loads
  
 ![](https://user-images.githubusercontent.com/69276073/139824547-e6920ad5-f66f-4a22-8824-a5b951cfe5ee.png)
 
-In foxess-ha these are available as **sensor.foxess_energy_generated** (daily kWh) and **sensor.foxess_solar_power** (real time kW).
+In foxess-ha these are available as **sensor.foxess_solar** (daily kWh) and **sensor.foxess_solar_power** (real time kW).
 
 This overcomes the issue in 1a) above for those with battery storage.
 
 Issue 1b (inverter losses) is still an issue however.
 
 When PV is not generating (say overnight) the mass balance method means any losses get lumped in to the energy_generated and solar_power entities, causing the former to decrease and the latter to turn negative.
-Using **sensor.foxess_energy_generated** as the solar source in the HA energy dashboard can lead to “negative solar power” in the hourly charts, mainly overnight.
+Using **sensor.foxess_solar** as the solar source in the HA energy dashboard can lead to “negative solar power” in the hourly charts, mainly overnight.
 
 Issue 1c is also not resolved, for those that want to understand individual string performance.
 
