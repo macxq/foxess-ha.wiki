@@ -39,7 +39,7 @@ Issue 1c is also not resolved, for those that want to understand individual stri
 
 In foxess-ha these are available as **sensor.foxess_pv1_power, sensor.foxess_pv2_power**, etc.
 
-These are the actual power readings that FoxESS is measuring and these do not go negative.
+These are the array power readings that FoxESS is measuring and (as far as we know!) these do not go negative.
 
 However they are only available as real time power values (kW) not daily accumulated energy values (kWh), so cannot be used directly in the HA energy dashboard. 
 
