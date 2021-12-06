@@ -59,13 +59,13 @@ platform: integration
 
 Theses entities are increasing totals, and can be plugged into the energy dashboard configuration;
  ![](https://user-images.githubusercontent.com/69276073/141095680-1e1a48d8-fc89-4594-959d-ae5395b63f00.png)
-This also allows separate forecasts for each array to be configured using [Solcast](https://github.com/oziee/ha-solcast-solar) or [Forecast.Solar](https://www.home-assistant.io/integrations/forecast_solar/);
  
 
 This gets round the issues in 1a, 1b (partly) and 1c.
 
 Inverter losses do still have an impact, it seems these will now appear as ”extra” consumption in the HA energy dashboard “Home” figures.
- 
+
+This also allows separate forecasts for each array to be configured using [Solcast](https://github.com/oziee/ha-solcast-solar) or [Forecast.Solar](https://www.home-assistant.io/integrations/forecast_solar/); 
 
 ***
 
