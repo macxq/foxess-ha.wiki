@@ -31,7 +31,7 @@ This overcomes the issue in 1a) above for those with battery storage.
 Issue 1b (inverter losses) is still an issue however.
 
 When PV is not generating (say overnight) the mass balance method means any losses get lumped in to the energy_generated and solar_power entities, causing the former to decrease and the latter to turn negative.
-Using sensor.foxess_energy_generated as the solar source in the HA energy dashboard can lead to “negative solar power” in the hourly charts, mainly overnight.
+Using **sensor.foxess_energy_generated** as the solar source in the HA energy dashboard can lead to “negative solar power” in the hourly charts, mainly overnight.
 
 Issue 1c is also not resolved, for those that want to understand individual string performance.
 
@@ -70,9 +70,9 @@ Theses entities are increasing totals, and can be plugged into the energy dashbo
 This also allows separate forecasts for each array to be configured using Solcast or Forecast.Solar;
  
 
-This gets round the issues in 1a, 1b and 1c.
+This gets round the issues in 1a, 1b (partly) and 1c.
 
-However inverter losses do still have an impact, and it seems these will now appear as ”extra” consumption in the HA energy dashboard “Home” figures;
+Inverter losses do still have an impact, it seems these will now appear as ”extra” consumption in the HA energy dashboard “Home” figures.
  
 
 ***
