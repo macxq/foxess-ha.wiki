@@ -81,5 +81,5 @@ utility_meter:
       cycle: daily
    daily_pv2_sum:
       source: sensor.pv2_sum
-      cycle: daily```
+      cycle: daily
 
