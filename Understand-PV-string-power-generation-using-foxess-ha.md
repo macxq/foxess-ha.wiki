@@ -44,26 +44,18 @@ These are the actual power readings that FoxESS is measuring and these do not go
 However they are only available as real time power values (kW) not daily accumulated energy values (kWh), so cannot be used directly in the HA energy dashboard. 
 
 To use them in the HA energy dashboard, [Riemann sum integral](https://www.home-assistant.io/integrations/integration/) entities can be created for each array in configuration.yaml (example for 2 array system);
-
-`platform: integration`
-
-`source: sensor.foxess_pv1_power`
-
-`name: pv1_sum`
-
-`unit_time: h`
-
-`round: 2`
-
-`platform: integration`
-
-`source: sensor.foxess_pv2_power`
-
-`name: pv2_sum`
-
-`unit_time: h`
-
-`round: 2`
+```
+platform: integration
+   source: sensor.foxess_pv1_power
+   name: pv1_sum
+   unit_time: h
+   round: 2
+platform: integration
+   source: sensor.foxess_pv2_power
+   name: pv2_sum
+   unit_time: h
+   round: 2
+```
 
 Theses entities are increasing totals, and can be plugged into the energy dashboard configuration;
  ![](https://user-images.githubusercontent.com/69276073/141095680-1e1a48d8-fc89-4594-959d-ae5395b63f00.png)
@@ -82,17 +74,12 @@ Inverter losses do still have an impact, it seems these will now appear as ”ex
 
 Add them as [utility meters](https://www.home-assistant.io/integrations/utility_meter/), sourced from the Riemann sum integrals above;
 
-`utility_meter:`
+```
+utility_meter:
+   daily_pv1_sum:
+      source: sensor.pv1_sum
+      cycle: daily
+   daily_pv2_sum:
+      source: sensor.pv2_sum
+      cycle: daily```
 
-`daily_pv1_sum:`
-
-`source: sensor.pv1_sum`
-
-`cycle: daily`
-
-`daily_pv2_sum:`
-
-`source: sensor.pv2_sum`
-
-`cycle: daily`
-# 
