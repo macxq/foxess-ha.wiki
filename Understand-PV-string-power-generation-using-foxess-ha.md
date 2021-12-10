@@ -57,7 +57,7 @@ platform: integration
    round: 2
 ```
 
-Theses entities are increasing totals, and can be plugged into the energy dashboard configuration;
+These entities are increasing totals, and can be plugged into the energy dashboard configuration;
  ![](https://user-images.githubusercontent.com/69276073/141095680-1e1a48d8-fc89-4594-959d-ae5395b63f00.png)
  
 
