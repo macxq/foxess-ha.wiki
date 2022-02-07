@@ -6,11 +6,11 @@ Example of a two inverter household, but technically supports an unlimited numbe
 ```
 sensor:
   - platform: foxess
-    name: FoxESS1 #Inverter 1
+    name: FoxESS1
     username: foxesscloud_username
     password: foxesscloud_password
     deviceID: foxesscloud_inverter_id1
-  - platform: foxess #Inverter 2
+  - platform: foxess
     name: FoxESS2
     username: foxesscloud_username
     password: foxesscloud_password
