@@ -37,5 +37,5 @@ Edit value:
 
 
 ---
-If you want to make is like a boos you can also do this editing database directly: 
+If you want to make is like a boss you can also do this editing database directly: 
 https://community.home-assistant.io/t/how-to-fix-statistics-data-e-g-energy-data/360966
