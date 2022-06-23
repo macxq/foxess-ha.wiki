@@ -67,6 +67,8 @@ Inverter losses do still have an impact, it seems these will now appear as ”ex
 
 This also allows separate forecasts for each array to be configured using [Solcast](https://github.com/oziee/ha-solcast-solar) or [Forecast.Solar](https://www.home-assistant.io/integrations/forecast_solar/); 
 
+Update:The Solcast HA integration no longer gives a forecast for each array in the energy dashboard, just a single forecast for total.
+
 ***
 
 
