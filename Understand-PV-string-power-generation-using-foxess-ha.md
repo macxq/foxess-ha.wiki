@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **Credits & Acknowledgements:**  
-> This guide was originally researched and written by **[@DaiButt](https://github.com/DaiButt)** and **[@macxq](https://github.com/macxq)**.  
+> This guide was originally researched and written by **[@DaiButt](https://github.com/DaiButt)**.  
 > This updated edition incorporates modern **FoxESS Cloud OpenAPI** endpoints, UI Helpers, monotonic ratchet safeguards (v0.52+), and multi-string expansion up to 18 strings (v0.43+ / v0.60+).
 
 ---
